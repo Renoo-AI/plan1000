@@ -1,0 +1,27 @@
+[
+  {
+    "id": "lead-001",
+    "businessName": "",
+    "category": "beauty_salon",
+    "city": "",
+    "instagram": "",
+    "facebook": "",
+    "website": "",
+    "whatsapp": "",
+    "phone": "",
+    "lastActiveDate": "",
+    "followerCount": 0,
+    "evidenceOfPain": [],
+    "customerQuote": "",
+    "currentOrderFlow": "DM only",
+    "websiteQualityScore": 0,
+    "opportunityScore": 0,
+    "bestOfferAngle": "",
+    "personalizedDmDraft": "",
+    "status": "not_contacted",
+    "nextAction": "",
+    "notes": "",
+    "createdAt": "",
+    "updatedAt": ""
+  }
+]
